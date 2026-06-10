@@ -1,0 +1,7 @@
+[2026-06-10 19:02:42,018] - [INFO] - User viewed the match list.
+[2026-06-10 19:03:31,157] - [INFO] - Match m03 added successfully
+[2026-06-10 19:03:45,900] - [WARNING] - User tried to update non-existing match m04
+[2026-06-10 19:04:05,731] - [INFO] - Match m03 score updated successfully
+[2026-06-10 19:04:08,753] - [INFO] - User viewed the match list.
+[2026-06-10 19:04:31,513] - [INFO] - User generated tournament report.
+[2026-06-10 19:06:01,246] - [INFO] - Application closed.
